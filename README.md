@@ -56,23 +56,11 @@ Servidor de nomes:  REGISTER <nome> <ip> <porta>  -> OK | ERRO <motivo>
 Aplicação:          CALC <expressao>              -> RESULT <valor> | ERRO <motivo>
 ```
 
-## Wireshark
-
-Interface: **Loopback** (`lo` no Linux, *Npcap Loopback Adapter* no Windows). Filtros úteis:
-
-| Objetivo | Filtro |
-|---|---|
-| Registro/resolução no servidor de nomes | `tcp.port == 5000` |
-| Aplicação TCP | `tcp.port == 6000` |
-| Aplicação UDP | `udp.port == 6001` |
-| Tudo do projeto | `tcp.port == 5000 \|\| tcp.port == 6000 \|\| udp.port == 6001` |
-| Ver o conteúdo das mensagens | botão direito → *Follow → TCP Stream* |
 
 ## Estrutura
 ```
 src/        código-fonte
 tests/      teste de concorrência
 resultados/ saídas reais do benchmark (CSV, gráfico, logs)
-docs/       relatório
 Makefile
 ```
