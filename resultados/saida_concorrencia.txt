@@ -1,0 +1,1 @@
+Concorrência: 50 clientes simultâneos -> TCP corretos: 50/50 | UDP corretos: 50/50

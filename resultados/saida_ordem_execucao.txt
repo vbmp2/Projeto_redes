@@ -1,0 +1,4 @@
+[TCP] tentativa 1/10 de registro falhou: Servidor de nomes indisponível em 127.0.0.1:5000 ([Errno 111] Connection refused)
+[TCP] tentativa 2/10 de registro falhou: Servidor de nomes indisponível em 127.0.0.1:5000 ([Errno 111] Connection refused)
+[TCP] Registrado no servidor de nomes: calc-tcp -> 127.0.0.1:6000
+[TCP] Serviço calculadora ouvindo em 127.0.0.1:6000
